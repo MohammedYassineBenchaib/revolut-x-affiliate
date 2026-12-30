@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohammedyassinebenchaib.github.io/revolut-x-affiliate/sitemap.xml
